@@ -40376,5 +40376,31 @@
     "start_date_local": "2026-11-27T16:45:43Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 32203.0,
+    "elevation_gain": 170.0,
+    "id": "21148245342",
+    "moving_time": 12399.0,
+    "name": "Letting my mind wander in bali\ud83c\udf34",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T04:28:34Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21151645364",
+    "moving_time": 3642.0,
+    "name": "Yin Yoga \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-11-28T17:15:14Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
