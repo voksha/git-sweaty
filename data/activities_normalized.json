@@ -40402,5 +40402,44 @@
     "start_date_local": "2026-11-28T17:15:14Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21174738115",
+    "moving_time": 2832.0,
+    "name": "Stretching & Flexibility",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-11-29T19:02:44Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21174741817",
+    "moving_time": 3770.0,
+    "name": "Yin Yoga by Chitra Natasya \ud83e\udeb7",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-11-30T17:16:45Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21175382275",
+    "moving_time": 3721.0,
+    "name": "Evening Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-11-30T18:25:00Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
