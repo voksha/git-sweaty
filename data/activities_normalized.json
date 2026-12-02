@@ -40435,10 +40435,36 @@
     "elevation_gain": 0.0,
     "id": "21175382275",
     "moving_time": 3721.0,
-    "name": "Evening Workout",
+    "name": "Breathwork by Chitra Natasya \ud83e\udeb7",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-11-30T18:25:00Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21187634635",
+    "moving_time": 3919.0,
+    "name": "Yin & Sound Bath by Chitra Natasya \ud83e\udeb7",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-01T18:31:02Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21200916120",
+    "moving_time": 10850.0,
+    "name": "Runner\u2019s Bodyweight Workout \ud83d\udcaa\ud83c\udffc",
     "raw_activity_type": "Workout",
     "raw_type": "Workout",
-    "start_date_local": "2026-11-30T18:25:00Z",
+    "start_date_local": "2026-12-02T17:01:16Z",
     "type": "Workout",
     "year": 2026
   }
