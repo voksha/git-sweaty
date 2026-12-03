@@ -40467,5 +40467,31 @@
     "start_date_local": "2026-12-02T17:01:16Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 6473.0,
+    "elevation_gain": 34.0,
+    "id": "21208102095",
+    "moving_time": 2625.0,
+    "name": "Munggu Beach to Seseh Loop\ud83c\udfc3\ud83c\udffb\u200d\u2642\ufe0f\ud83c\udf34",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T06:21:50Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21210260302",
+    "moving_time": 2927.0,
+    "name": "Lower Body Myofascial Release\ud83e\uddb5\ud83c\udffd",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-03T12:17:12Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
