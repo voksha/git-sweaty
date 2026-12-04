@@ -40493,5 +40493,44 @@
     "start_date_local": "2026-12-03T12:17:12Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21220297103",
+    "moving_time": 2403.0,
+    "name": "Dummbells Workout \ud83d\udcaa\ud83c\udffc",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-03T19:40:31Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 1238.0,
+    "elevation_gain": 3.0,
+    "id": "21222841246",
+    "moving_time": 1202.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-04T14:44:09Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21223560378",
+    "moving_time": 4917.0,
+    "name": "Afternoon Yoga",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-04T16:06:36Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
