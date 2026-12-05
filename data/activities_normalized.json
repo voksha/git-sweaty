@@ -40532,5 +40532,18 @@
     "start_date_local": "2026-12-04T16:06:36Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 6114.0,
+    "elevation_gain": 29.0,
+    "id": "21231151845",
+    "moving_time": 2429.0,
+    "name": "Easy is the key\ud83d\udd11",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T06:28:11Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
