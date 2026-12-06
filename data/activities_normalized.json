@@ -40545,5 +40545,18 @@
     "start_date_local": "2026-12-05T06:28:11Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21250142419",
+    "moving_time": 1844.0,
+    "name": "Night Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-06T21:00:01Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
