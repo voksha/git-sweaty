@@ -21839,6 +21839,34 @@
       "subtype": "Workout",
       "type": "Workout",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 17,
+      "subtype": "StairStepper",
+      "type": "StairStepper",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 17,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 6,
+      "subtype": "Workout",
+      "type": "Workout",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 6,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41837,6 +41865,15 @@
           "distance": 8232.0,
           "elevation_gain": 0.0,
           "moving_time": 1802.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21258775215"
+          ],
+          "count": 1,
+          "distance": 10053.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2086.0
         }
       },
       "Rowing": {
@@ -43515,6 +43552,15 @@
           "distance": 6114.0,
           "elevation_gain": 29.0,
           "moving_time": 2429.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21266821147"
+          ],
+          "count": 1,
+          "distance": 6760.6,
+          "elevation_gain": 0.0,
+          "moving_time": 2323.0
         }
       },
       "StairStepper": {
@@ -43526,6 +43572,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1361.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21258429810"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1818.0
         }
       },
       "Swim": {
@@ -46791,6 +46846,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1844.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21266821018"
+          ],
+          "count": 1,
+          "distance": 458.6,
+          "elevation_gain": 0.0,
+          "moving_time": 339.0
         }
       },
       "Yoga": {
@@ -46969,7 +47033,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:15:34.911212+00:00",
+  "generated_at": "2026-12-08T03:59:35.345175+00:00",
   "other_bucket": "OtherSports",
   "repo": "voksha/git-sweaty",
   "source": "strava",
