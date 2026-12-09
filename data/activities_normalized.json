@@ -40610,5 +40610,44 @@
     "start_date_local": "2026-12-08T06:54:36Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21268873043",
+    "moving_time": 4855.0,
+    "name": "Myofascial Release + Steam Room \ud83d\udc86\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-08T12:15:24Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21270628144",
+    "moving_time": 3622.0,
+    "name": "Core & Strength Conditioning by Christian Fandino \ud83d\udcaa\ud83c\udffc",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-08T17:00:13Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 6467.8,
+    "elevation_gain": 34.0,
+    "id": "21279645540",
+    "moving_time": 2851.0,
+    "name": "Seseh Slow Down \ud83d\udc0c",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T06:32:34Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
