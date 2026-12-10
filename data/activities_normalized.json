@@ -40649,5 +40649,31 @@
     "start_date_local": "2026-12-09T06:32:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21281449697",
+    "moving_time": 3602.0,
+    "name": "Gentle Yoga \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-09T11:00:49Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 5369.0,
+    "elevation_gain": 29.0,
+    "id": "21291280453",
+    "moving_time": 2133.0,
+    "name": "Rise Run Bali X The Dog House \ud83d\udc15",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T06:14:57Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
