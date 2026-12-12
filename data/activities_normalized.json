@@ -40675,5 +40675,31 @@
     "start_date_local": "2026-12-10T06:14:57Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 2.2,
+    "elevation_gain": 0.0,
+    "id": "21306358918",
+    "moving_time": 1865.0,
+    "name": "Afternoon Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-11T17:36:29Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 50981.0,
+    "elevation_gain": 2431.0,
+    "id": "21315507790",
+    "moving_time": 28313.0,
+    "name": "Bali Coast Ultra \u26f0\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-12T04:00:00Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]

@@ -21902,6 +21902,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 17,
+      "subtype": "Workout",
+      "type": "Workout",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 4,
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -43836,6 +43850,15 @@
           "distance": 23827.0,
           "elevation_gain": 354.0,
           "moving_time": 8058.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21315507790"
+          ],
+          "count": 1,
+          "distance": 50981.0,
+          "elevation_gain": 2431.0,
+          "moving_time": 28313.0
         }
       },
       "Walk": {
@@ -46910,6 +46933,15 @@
           "distance": 458.6,
           "elevation_gain": 0.0,
           "moving_time": 8816.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21306358918"
+          ],
+          "count": 1,
+          "distance": 2.2,
+          "elevation_gain": 0.0,
+          "moving_time": 1865.0
         }
       },
       "Yoga": {
@@ -47097,7 +47129,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:27:36.942607+00:00",
+  "generated_at": "2026-12-12T07:23:44.191354+00:00",
   "other_bucket": "OtherSports",
   "repo": "voksha/git-sweaty",
   "source": "strava",
