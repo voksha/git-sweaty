@@ -40701,5 +40701,83 @@
     "start_date_local": "2026-12-12T04:00:00Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 75.0,
+    "elevation_gain": 0.0,
+    "id": "21329199333",
+    "moving_time": 140.0,
+    "name": "Afternoon Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-12T15:00:52Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 1343.1,
+    "elevation_gain": 4.0,
+    "id": "21329199382",
+    "moving_time": 1208.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-12T14:23:52Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21329199386",
+    "moving_time": 4045.0,
+    "name": "Breathwork / Meditation by Kemie Carpio \ud83e\udeb7",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-13T17:15:42Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21336959968",
+    "moving_time": 1908.0,
+    "name": "Morning Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-14T06:00:36Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21337741085",
+    "moving_time": 3641.0,
+    "name": "Breathwork & Flow \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-14T08:00:07Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21338356771",
+    "moving_time": 3625.0,
+    "name": "Mobility: Spine\u2695\ufe0f",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-14T11:00:04Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
