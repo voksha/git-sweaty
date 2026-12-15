@@ -40682,7 +40682,7 @@
     "elevation_gain": 0.0,
     "id": "21306358918",
     "moving_time": 1865.0,
-    "name": "Afternoon Workout",
+    "name": "Bali Coast Ultra BIB Pickup \ud83d\uddc2\ufe0f",
     "raw_activity_type": "Workout",
     "raw_type": "Workout",
     "start_date_local": "2026-12-11T17:36:29Z",
@@ -40721,7 +40721,7 @@
     "elevation_gain": 4.0,
     "id": "21329199382",
     "moving_time": 1208.0,
-    "name": "Afternoon Walk",
+    "name": "Walk to Ramayana Resort \ud83c\udf0a",
     "raw_activity_type": "Walk",
     "raw_type": "Walk",
     "start_date_local": "2026-12-12T14:23:52Z",
@@ -40747,7 +40747,7 @@
     "elevation_gain": 0.0,
     "id": "21336959968",
     "moving_time": 1908.0,
-    "name": "Morning Workout",
+    "name": "Stretching & Flexibility \ud83e\udea2",
     "raw_activity_type": "Workout",
     "raw_type": "Workout",
     "start_date_local": "2026-12-14T06:00:36Z",
@@ -40778,6 +40778,19 @@
     "raw_type": "Workout",
     "start_date_local": "2026-12-14T11:00:04Z",
     "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21352656806",
+    "moving_time": 3675.0,
+    "name": "Yin & Sound Bath \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-15T18:32:38Z",
+    "type": "Yoga",
     "year": 2026
   }
 ]
