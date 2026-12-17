@@ -40831,5 +40831,18 @@
     "start_date_local": "2026-12-16T17:00:10Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21377757265",
+    "moving_time": 3610.0,
+    "name": "Strength Conditioning + Core \ud83d\udcaa\ud83c\udffc",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-17T17:00:40Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
