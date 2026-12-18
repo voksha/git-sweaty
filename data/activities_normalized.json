@@ -40844,5 +40844,31 @@
     "start_date_local": "2026-12-17T17:00:40Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 5060.6,
+    "elevation_gain": 27.0,
+    "id": "21382464471",
+    "moving_time": 1779.0,
+    "name": "Rise Run Bali X The Goat Father \ud83d\udc10",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T06:13:45Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21384329367",
+    "moving_time": 3609.0,
+    "name": "Mobility: Hip, Knee & Ankle \ud83d\udcaa\ud83c\udffc",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-18T11:00:31Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
