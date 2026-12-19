@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:30:03.528931+00:00",
+  "generated_at": "2026-12-19T19:00:02.502627+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -19435,6 +19435,16 @@
           "distance": 420.3,
           "elevation_gain": 11.0,
           "moving_time": 465.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21394834328",
+            "21398071309"
+          ],
+          "count": 2,
+          "distance": 2855.0,
+          "elevation_gain": 79.0,
+          "moving_time": 3581.0
         }
       },
       "Padel": {
@@ -21921,6 +21931,15 @@
           "distance": 75.0,
           "elevation_gain": 0.0,
           "moving_time": 140.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21394834323"
+          ],
+          "count": 1,
+          "distance": 25.0,
+          "elevation_gain": 0.0,
+          "moving_time": 29.0
         }
       },
       "TrailRun": {

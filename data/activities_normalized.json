@@ -40870,5 +40870,44 @@
     "start_date_local": "2026-12-18T11:00:31Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 25.0,
+    "elevation_gain": 0.0,
+    "id": "21394834323",
+    "moving_time": 29.0,
+    "name": "Lunch Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-19T11:54:11Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 442.0,
+    "elevation_gain": 6.0,
+    "id": "21394834328",
+    "moving_time": 528.0,
+    "name": "Goa Raja Waterfall\ud83c\udf33",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-19T13:37:01Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2413.0,
+    "elevation_gain": 73.0,
+    "id": "21398071309",
+    "moving_time": 3053.0,
+    "name": "Afternoon Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-19T16:01:55Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
