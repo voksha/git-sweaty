@@ -40903,11 +40903,37 @@
     "elevation_gain": 73.0,
     "id": "21398071309",
     "moving_time": 3053.0,
-    "name": "Afternoon Hike",
+    "name": "Krisik Waterfall \ud83c\udf33",
     "raw_activity_type": "Hike",
     "raw_type": "Hike",
     "start_date_local": "2026-12-19T16:01:55Z",
     "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21406446982",
+    "moving_time": 3641.0,
+    "name": "Vinyasa Yoga \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-20T16:00:23Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21407304434",
+    "moving_time": 3616.0,
+    "name": "Breathwork & Meditation \ud83e\uddd8\ud83c\udffb\u200d\u2642\ufe0f",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-20T17:15:02Z",
+    "type": "Yoga",
     "year": 2026
   }
 ]
