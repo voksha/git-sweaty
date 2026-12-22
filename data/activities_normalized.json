@@ -40987,5 +40987,31 @@
     "start_date_local": "2026-12-21T18:25:08Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 8095.9,
+    "elevation_gain": 32.0,
+    "id": "21425883124",
+    "moving_time": 2168.0,
+    "name": "Continuum Athletics X OpenHouse Intervals \u2600\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T06:36:52Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 3234.0,
+    "elevation_gain": 0.0,
+    "id": "21429962981",
+    "moving_time": 849.0,
+    "name": "CHASE 3K Time Trial \ud83c\udf27",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T18:13:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
