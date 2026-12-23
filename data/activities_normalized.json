@@ -41013,5 +41013,18 @@
     "start_date_local": "2026-12-22T18:13:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 21266.6,
+    "elevation_gain": 103.0,
+    "id": "21437782206",
+    "moving_time": 7937.0,
+    "name": "Run to Flowerboy\ud83c\udf3a",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T05:06:15Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
