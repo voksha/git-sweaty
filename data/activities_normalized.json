@@ -41026,5 +41026,18 @@
     "start_date_local": "2026-12-23T05:06:15Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 1356.9,
+    "elevation_gain": 5.0,
+    "id": "21453859780",
+    "moving_time": 1540.0,
+    "name": "Xmas / Super Moon Manifestation Walk \ud83c\udf84\ud83c\udf15 \ud83c\udf27",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-24T19:25:17Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
