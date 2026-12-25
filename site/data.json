@@ -22098,6 +22098,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 6,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -43857,6 +43864,15 @@
           "distance": 21266.6,
           "elevation_gain": 103.0,
           "moving_time": 7937.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21459163152"
+          ],
+          "count": 1,
+          "distance": 6462.0,
+          "elevation_gain": 31.0,
+          "moving_time": 2269.0
         }
       },
       "StairStepper": {
@@ -47497,7 +47513,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:28:04.774669+00:00",
+  "generated_at": "2026-12-25T20:25:01.570507+00:00",
   "other_bucket": "OtherSports",
   "repo": "voksha/git-sweaty",
   "source": "strava",
