@@ -41072,7 +41072,7 @@
     "elevation_gain": 1448.0,
     "id": "21480881071",
     "moving_time": 25665.0,
-    "name": "Morning Jog avec Om Jono \ud83c\udf33\ud83c\udfc3\ud83c\udffb\u200d\u2642\ufe0f",
+    "name": "Morning Jog avec Om Jono \ud83c\udf33\ud83c\udfc3\ud83c\udffb\u200d\u2642\ufe0f\ud83d\udc15",
     "raw_activity_type": "Run",
     "raw_type": "TrailRun",
     "start_date_local": "2026-12-27T05:43:14Z",
@@ -41090,6 +41090,32 @@
     "raw_type": "Swim",
     "start_date_local": "2026-12-27T14:44:46Z",
     "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 5087.0,
+    "elevation_gain": 26.0,
+    "id": "21490946795",
+    "moving_time": 1703.0,
+    "name": "Revs Run Club \u2615\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-28T06:13:00Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 3354.8,
+    "elevation_gain": 0.0,
+    "id": "21502902085",
+    "moving_time": 781.0,
+    "name": "CHASE 38 : Last one of the year \ud83d\udee4\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T06:49:09Z",
+    "type": "Run",
     "year": 2026
   }
 ]
