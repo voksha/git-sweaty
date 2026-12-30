@@ -41117,5 +41117,31 @@
     "start_date_local": "2026-12-29T06:49:09Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 10238.9,
+    "elevation_gain": 42.0,
+    "id": "21515867888",
+    "moving_time": 3688.0,
+    "name": "Flowerboy\ud83c\udf3a",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T06:09:30Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 26023.0,
+    "elevation_gain": 145.0,
+    "id": "21527887675",
+    "moving_time": 11961.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T03:51:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
