@@ -22161,6 +22161,27 @@
       "subtype": "Workout",
       "type": "Workout",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 5,
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 20,
+      "subtype": "Elliptical",
+      "type": "Elliptical",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 19,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -47639,9 +47660,44 @@
           "moving_time": 7303.0
         }
       }
+    },
+    "2027": {
+      "Elliptical": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544532068"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2533.0
+        }
+      },
+      "TrailRun": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21540725331"
+          ],
+          "count": 1,
+          "distance": 27693.7,
+          "elevation_gain": 320.0,
+          "moving_time": 11275.0
+        }
+      },
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544532078"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2423.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:12:40.135486+00:00",
+  "generated_at": "2027-01-01T21:35:24.514427+00:00",
   "other_bucket": "OtherSports",
   "repo": "voksha/git-sweaty",
   "source": "strava",
@@ -47802,6 +47858,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

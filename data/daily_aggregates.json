@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:12:40.107783+00:00",
+  "generated_at": "2027-01-01T21:35:24.462327+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -25474,6 +25474,41 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 7303.0
+        }
+      }
+    },
+    "2027": {
+      "Elliptical": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544532068"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2533.0
+        }
+      },
+      "TrailRun": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21540725331"
+          ],
+          "count": 1,
+          "distance": 27693.7,
+          "elevation_gain": 320.0,
+          "moving_time": 11275.0
+        }
+      },
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544532078"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2423.0
         }
       }
     }

@@ -41156,5 +41156,44 @@
     "start_date_local": "2026-12-31T21:16:56Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 27693.7,
+    "elevation_gain": 320.0,
+    "id": "21540725331",
+    "moving_time": 11275.0,
+    "name": "New Year, New Me \ud83d\ude42\u200d\u2194\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2027-01-01T05:39:07Z",
+    "type": "TrailRun",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21544532068",
+    "moving_time": 2533.0,
+    "name": "Elliptical Forward & Reverse \ud83d\udd1b",
+    "raw_activity_type": "Elliptical",
+    "raw_type": "Elliptical",
+    "start_date_local": "2027-01-01T20:23:42Z",
+    "type": "Elliptical",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21544532078",
+    "moving_time": 2423.0,
+    "name": "Stretching & Dumbbells Workout \ud83d\udcaa\ud83c\udffc",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2027-01-01T19:42:53Z",
+    "type": "WeightTraining",
+    "year": 2027
   }
 ]
